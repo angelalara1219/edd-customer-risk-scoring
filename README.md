@@ -6,7 +6,7 @@ An explainable customer risk scoring model for enhanced due diligence (EDD) acro
 
 ## Why I built this
 
-At Bitcoin Depot I built the customer risk scoring model for our EDD customers in the US, Canada, and Australia. The math was never the hard part. The hard part was making a score that an analyst could act on, a manager could defend, and an examiner could follow from start to finish: *why is this customer High, and what are we doing about it?*
+At Bitcoin Depot I designed a customer risk scoring model for EDD customers in the US, Canada, and Australia. The math was never the hard part. The hard part was making a score that an analyst could act on, a manager could defend, and an examiner could follow from start to finish: *why is this customer High, and what are we doing about it?*
 
 This is a clean-room rebuild of that idea. The factors and weights are my own, written for this project, and it runs on synthetic customers.
 
