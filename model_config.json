@@ -1,0 +1,66 @@
+{
+  "model_version": "1.0",
+  "effective_date": "2026-12-01",
+  "tiers": {
+    "Low": 0,
+    "Medium": 25,
+    "High": 50
+  },
+  "review_cycle_months": {
+    "Low": 36,
+    "Medium": 24,
+    "High": 12
+  },
+  "currency": {
+    "US": "USD",
+    "CA": "CAD",
+    "AU": "AUD"
+  },
+  "volume_bands_90d": {
+    "_note": "90-day volume in local currency. Each jurisdiction is tuned separately, the same way screening and EDD triggers were tuned per country.",
+    "US": [[0, 0], [10000, 5], [25000, 10], [50000, 15]],
+    "CA": [[0, 0], [13500, 5], [34000, 10], [68000, 15]],
+    "AU": [[0, 0], [15000, 5], [38000, 10], [76000, 15]]
+  },
+  "points": {
+    "residence_area_risk": {"low": 0, "medium": 4, "high": 8},
+    "source_of_funds": {
+      "salary": 0,
+      "business_income": 3,
+      "savings": 2,
+      "investments": 2,
+      "pension": 0,
+      "gift_or_loan": 8,
+      "not_provided": 12
+    },
+    "sof_inconsistent_with_occupation": 8,
+    "activity_vs_expected": [[0, 0], [1.5, 4], [3.0, 10], [5.0, 15]],
+    "channel": {"bank_linked": 0, "mixed": 3, "cash_kiosk": 6},
+    "wallet_risk_score": [[0, 0], [4, 5], [6, 10], [8, 18]],
+    "wallet_exposure": {
+      "none": 0,
+      "high_risk_exchange": 6,
+      "gambling": 4,
+      "mixer": 12,
+      "scam": 15,
+      "darknet": 20,
+      "sanctioned": 25
+    },
+    "shared_wallet_customers": [[1, 0], [2, 6], [4, 12]],
+    "pep": {"none": 0, "rca": 8, "domestic": 10, "foreign": 20},
+    "sanctions_screening": {"clear": 0, "false_positive_cleared": 2, "potential_match": 25},
+    "adverse_media": {"none": 0, "unconfirmed": 5, "confirmed": 15},
+    "id_verification": {"verified": 0, "pending": 4, "mismatch": 12},
+    "elder_scam_indicators": 12,
+    "docs_requested_not_provided": 10
+  },
+  "floors": {
+    "_note": "Hard triggers. The final tier can never be lower than these, by score or by override.",
+    "sanctions_screening=potential_match": "High",
+    "wallet_exposure=sanctioned": "High",
+    "pep=foreign": "High",
+    "adverse_media=confirmed": "High",
+    "pep=domestic": "Medium",
+    "pep=rca": "Medium"
+  }
+}

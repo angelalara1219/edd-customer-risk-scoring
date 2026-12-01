@@ -1,0 +1,6 @@
+customer_id,override_tier,reason,approved_by,approved_on,expires_on
+C100015,Low,Volume spike traced to a one-time home sale; closing statement on file,BSA Officer,2026-11-12,2027-05-12
+C100003,High,Law enforcement request received on this customer,BSA Officer,2026-11-20,
+C100097,Low,Long-time customer with steady activity,EDD Analyst,2026-11-18,
+C100069,Low,Business owner; activity matches seasonal sales,,2026-11-19,
+C100001,Medium,Pending source of funds documents,Compliance Manager,2026-08-01,2026-10-31
